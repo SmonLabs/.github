@@ -10,8 +10,7 @@
   <img
     alt="SmonLab — Ideas, turned into software."
     src="https://raw.githubusercontent.com/SmonLabs/.github/main/profile/banner-light.png"
-    width="1200"
-    height="320"
+    width="100%"
   />
 </picture>
 
@@ -35,4 +34,4 @@
 
 ### Directory
 
-[smonlab.com](https://smonlab.com) · [SmonDrop](https://drop.smonlab.com) · [Lab Archive](https://smonlab.com/lab) · [Live Telemetry](https://smonlab.com/status) · [hi@smonlab.com](mailto:hi@smonlab.com)
+[smonlab.com](https://smonlab.com) · [Smon Sans SC](https://github.com/smonlabs/smon-sans) · [SmonDrop](https://drop.smonlab.com) · [Lab Archive](https://smonlab.com/lab) · [Live Telemetry](https://smonlab.com/status) · [hi@smonlab.com](mailto:hi@smonlab.com)
